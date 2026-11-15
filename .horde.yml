@@ -12,17 +12,16 @@ list: horde
 type: application
 homepage: https://www.horde.org/apps/webmail
 authors:
-  -
-    name: Jan Schneider
+  - name: Jan Schneider
     user: jan
     email: jan@horde.org
     active: true
     role: lead
 version:
-  release: 6.0.0
+  release: 6.1.0-alpha
   api: 6.0.0
 state:
-  release: beta
+  release: alpha
   api: beta
 license:
   identifier: OSI certified
@@ -45,3 +44,4 @@ dependencies:
       pear.horde.org/timeobjects: ^2.1.4
       pear.horde.org/trean: ^1.1.9
       pear.horde.org/turba: ^4.2.21
+vendor: horde
